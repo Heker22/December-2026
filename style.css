@@ -1,0 +1,35 @@
+.container{
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+body{
+    background-image: url(./img/christmas_tree.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.box{
+    border-radius: 50%;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    margin: 50px auto;
+    background-image: url(./img/christmas_tree.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.title{
+    font-size: 32px;
+    font-weight: 800;
+    color: red;
+    font-style: italic;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.title:hover,
+.title:focus{
+    color: green;
+}
