@@ -26,7 +26,7 @@ const arrayThree = arrayTwo.slice(0, 5);
 
 console.log(arrayThree)
 
-/*4*/
+/*4
 
 function logItems(items){
     for(let i = 0; i < items.length; i++){
@@ -35,3 +35,59 @@ function logItems(items){
 }
 
 logItems(['Mango', 'Kiwi', 'Poly', 'Ajax']);
+
+/*5
+
+const students = [
+    {
+        name: 'Poly',
+        age: 14,
+        gender: 'boy',
+        grade: 8
+    },
+    {
+        name: 'Alan',
+        age: 15,
+        gender: 'boy',
+        grade: 6
+    },
+    {
+        name: 'Bella',
+        age: 13,
+        gender: 'girl',
+        grade: 7
+    },
+    {
+        name: 'Sophie',
+        age: 16,
+        gender: 'girl',
+        grade: 9
+    }]
+
+function getAverage(students){
+    let average = 0;
+
+    for(const student of students){
+        average += student.grade;
+    }
+
+    return average / students.length;
+}
+
+console.log(getAverage(students))
+
+
+const student = {
+    name: 'Bruce',
+    surname: 'Lee',
+    grades: [4, 5, 3]
+  };
+ 
+
+
+function calculateAverageGrade ({grades}){
+    const sum = grades.reduce((total, grade) => total + grade, 0)
+    return sum / grades.length
+}
+
+  console.log(calculateAverageGrade(student));*/
