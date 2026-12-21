@@ -91,3 +91,35 @@ function calculateAverageGrade ({grades}){
 }
 
   console.log(calculateAverageGrade(student));*/
+
+
+/*ДЗ для 22/12/26*/
+
+/*1
+const user = {
+    name: "Ivan",
+    years: 30,
+};
+
+const name1 = user.name;
+const age = user.years;
+
+const isAdmin = false;
+*/
+
+/*2 da finire
+Scrivi un codice per cercare un login
+ - Se il login non esiste, mostra il messaggio 'Utente [login] non trovato.'
+ - Se il login è trovato, mostra il messaggio 'Utente [login] trovato.'*/
+const logins = ['m4ngoDoge', 'k1widab3st', 'poly1scute', 'aj4xth3m4n'];
+const loginToFind = 'aj4xth3m4n';
+
+
+/*3 da finire
+Scrivi la funzione 
+findSmallesNumber(numbers) per trovare il numero 
+più piccolo in un array, a condizione che i numeri siano unici (non si ripetono).*/
+
+console.log(findSmallesNumber([3, 8, 12, -2, 15])); // -2
+console.log(findSmallesNumber([100, 54, 8, 12, 47])); // 8
+console.log(findSmallesNumber([7, 21, 84, 15, 4])); // 4
