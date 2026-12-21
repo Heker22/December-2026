@@ -120,6 +120,12 @@ Scrivi la funzione
 findSmallesNumber(numbers) per trovare il numero 
 più piccolo in un array, a condizione che i numeri siano unici (non si ripetono).*/
 
+
+
+function findSmallesNumber(numbers){
+    
+}
+
 console.log(findSmallesNumber([3, 8, 12, -2, 15])); // -2
 console.log(findSmallesNumber([100, 54, 8, 12, 47])); // 8
 console.log(findSmallesNumber([7, 21, 84, 15, 4])); // 4
