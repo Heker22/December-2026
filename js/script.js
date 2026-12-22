@@ -93,39 +93,80 @@ function calculateAverageGrade ({grades}){
   console.log(calculateAverageGrade(student));*/
 
 
-/*ДЗ для 22/12/26*/
+/*ДЗ для 22/12/26
 
-/*1
+
 const user = {
     name: "Ivan",
     years: 30,
 };
 
-const name1 = user.name;
-const age = user.years;
+const {name, years: age, isAdmin= false } = user;
 
-const isAdmin = false;
-*/
+console.log(name)
+console.log(age)
+console.log(isAdmin)
+
 
 /*2 da finire
 Scrivi un codice per cercare un login
- - Se il login non esiste, mostra il messaggio 'Utente [login] non trovato.'
- - Se il login è trovato, mostra il messaggio 'Utente [login] trovato.'*/
+ - Se il login non esiste, mostra il messaggio 'Utente [login] non trovato.'
+ - Se il login è trovato, mostra il messaggio 'Utente [login] trovato.'
+
 const logins = ['m4ngoDoge', 'k1widab3st', 'poly1scute', 'aj4xth3m4n'];
 const loginToFind = 'aj4xth3m4n';
+
+if (logins.includes(loginToFind)) {
+    console.log(`Utente ${loginToFind} trovato`)
+} else {
+    console.log(`Utente ${loginToFind} non trovato`)
+}
 
 
 /*3 da finire
 Scrivi la funzione 
 findSmallesNumber(numbers) per trovare il numero 
-più piccolo in un array, a condizione che i numeri siano unici (non si ripetono).*/
+più piccolo in un array, a condizione che i numeri siano unici (non si ripetono).
 
 
+function findSmallesNumber(numbers) {
+    let smallest = numbers[0];
 
-function findSmallesNumber(numbers){
-    
+    for (let i = 1; i < numbers.length; i++) {
+        if (numbers[i] < smallest) {
+            smallest = numbers[i];
+        }
+    }
+
+    return smallest
 }
 
 console.log(findSmallesNumber([3, 8, 12, -2, 15])); // -2
 console.log(findSmallesNumber([100, 54, 8, 12, 47])); // 8
-console.log(findSmallesNumber([7, 21, 84, 15, 4])); // 4
+console.log(findSmallesNumber([7, 21, 84, 15, 4])); // 4*/
+
+/*finish*/
+
+/*practice*/
+/*1
+const array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+function findNum(array){
+    return array.filter(number => number % 2 === 1)
+}
+
+console.log(findNum(array))
+*/
+
+const people = [
+  { name: 'John', age: 32, occupation: 'programmer' },
+  { name: 'Jane', age: 26, occupation: 'teacher' },
+  { name: 'Mike', age: 42, occupation: 'engineer' },
+  { name: 'Emily', age: 17, occupation: 'designer' }
+];
+
+function findName(people){
+    return people.filter(person => person.age > 18).map(person => person.name)
+}
+
+console.log(findName(people))
