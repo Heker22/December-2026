@@ -156,17 +156,42 @@ function findNum(array){
 }
 
 console.log(findNum(array))
-*/
+
 
 const people = [
-  { name: 'John', age: 32, occupation: 'programmer' },
-  { name: 'Jane', age: 26, occupation: 'teacher' },
-  { name: 'Mike', age: 42, occupation: 'engineer' },
-  { name: 'Emily', age: 17, occupation: 'designer' }
+    { name: 'John', age: 32, occupation: 'programmer' },
+    { name: 'Jane', age: 26, occupation: 'teacher' },
+    { name: 'Mike', age: 42, occupation: 'engineer' },
+    { name: 'Emily', age: 17, occupation: 'designer' }
 ];
 
-function findName(people){
+function findName(people) {
     return people.filter(person => person.age > 18).map(person => person.name)
 }
 
 console.log(findName(people))
+
+
+const button = document.getElementById('btn');
+const textInput = document.getElementById('input');
+
+
+button.addEventListener('click', () => {
+    button.textContent = textInput.value;
+})*/
+
+const title = document.createElement('h1');
+
+title.textContent = 'Merry Christmas';
+title.classList.add('main-title')
+
+document.body.prepend(title)
+
+const style = document.createElement('style');
+style.textContent = `
+.main-title {
+color: red;
+font-size: 24px;
+text-align: center;
+}`
+document.head.append(style)
